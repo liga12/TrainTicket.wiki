@@ -1,2 +1,2 @@
 Резервирование билетов
-![image](https://yadi.sk/i/BMDg781b3QTB6G)
+![image](https://raw.githubusercontent.com/maksym-k/tickets/master/ua_train_map.png)
